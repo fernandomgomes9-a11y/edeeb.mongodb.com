@@ -26,3 +26,4 @@ The vulnerability is caused by unsafe handling of user input, which is directly 
 ```
 ![POC1](https://github.com/user-attachments/assets/09db1ce4-419c-46d4-a336-163b847e57a7)
 ![POC2](https://github.com/user-attachments/assets/989cd9bb-8912-48cb-be7b-3740eed0d6df)
+![POC3](https://github.com/user-attachments/assets/20f7e08f-9e0c-42d5-87ab-8af3a7f10b7e)
